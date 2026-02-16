@@ -131,7 +131,7 @@ export default function Home() {
             </div>
 
             <div className="contact-item">
-              <strong>Адрес:</strong> 117624, город Москва, Старокрымская ул, д. 15 к. 1, помещ. 44/1п
+              <strong>Адрес:</strong> 117447, город Москва, ул Дмитрия Ульянова, д. 31, помещ. 55/4
             </div>
           </div>
         </section>
